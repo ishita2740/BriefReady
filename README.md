@@ -3,7 +3,7 @@
 ### Better Briefs. Better Builds.
 
 <p align="center">
-  <img src="[YOUR_LOGO_PATH_HERE](https://github.com/ishita2740/BriefReady/blob/main/logo.png)" alt="BriefReady Logo" width="220"/>
+  <img src="https://github.com/ishita2740/BriefReady/blob/main/logo.png" alt="BriefReady Logo" width="220"/>
 </p>
 
 <p align="center">
